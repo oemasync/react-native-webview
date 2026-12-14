@@ -57,3 +57,6 @@ buck-out/
 
 # CocoaPods
 /ios/Pods/
+
+# Iris scratch (task-local, never commit)
+.iris/
